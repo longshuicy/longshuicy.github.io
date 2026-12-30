@@ -246,8 +246,11 @@ h2 { font-size: 24px; line-height: 1.2; font-weight: 800; letter-spacing: -.02em
 .month dl > div { display: grid; grid-template-columns: 72px minmax(0, 1fr); align-items: baseline; border-top: 1px solid var(--line); padding: 9px 0; }
 .month dt { font-size: 14px; font-weight: 700; }
 .month dd { max-width: 640px; font-family: var(--display); font-size: 16px; line-height: 1.45; color: var(--soft); text-wrap: pretty; }
-.covers:not(:has(> :not([hidden]))) { display: none; }
-.covers:not(:has(> :not([hidden]))) + dl > div { border-top: 0; padding: 2px 0 0; }
+.covers:empty { display: none; }
+.covers:empty + dl > div:first-child { border-top: 0; padding-top: 2px; }
+/* One kind across all months (life.js): the label is the month. */
+.month.flat dl > div { grid-template-columns: 128px minmax(0, 1fr); }
+.month.flat dt { font-weight: 400; color: var(--muted); }
 
 /* A cover is a coloured tile with the title on it, and the real artwork laid on
    top. If the artwork fails to load it removes itself and the tile shows. */

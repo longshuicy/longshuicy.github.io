@@ -50,4 +50,6 @@ Copy an existing month in `life/index.html`. Each has a row of covers and a list
 
 Films are not on TVmaze. Save a poster about 400px wide into `life/covers/` (IMDb images do not load when linked directly).
 
+The buttons above the months (Read, Listen and so on) gather that kind from every month into one list. `life/life.js` builds it from the months, so there is nothing extra to update.
+
 The home page repeats the current month under "Life in ...", so update both.
