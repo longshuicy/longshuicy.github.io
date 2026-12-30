@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="icon" href="/assets/logo.png">
 </head>
@@ -27,11 +27,18 @@
 <div class="wrap">
 <header class="site-head">
   <a class="brand" href="/">Chen Wang</a>
-  <nav class="site-nav" aria-label="Sections"><ul><li><a href="/cv/">CV</a></li><li><a href="/projects/">Projects</a></li><li><a href="/play/">Play</a></li><li><a href="/art/">Art</a></li><li><a href="/life/">Life</a></li></ul></nav>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="/cv/">CV</a>
+    <a href="/projects/">Professional projects</a>
+    <a href="/play/">Personal projects</a>
+    <a href="/art/">Art</a>
+    <a href="/life/">Life</a>
+  </nav>
 </header>
 
+<main>
 <div class="page-head">
-  <h1 class="page-title">Essays</h1>
+  <h1>Essays</h1>
   <p class="lede">Notes on software, science, and the people in between.</p>
 </div>
 
@@ -43,93 +50,150 @@
      - Reviewing for Gateways and PEARC: what makes a submission good
      - Why I made Superstes and WrongUINverse
 -->
-<section id="posts">
-  <h2>Posts</h2>
-  <div class="item">
-    <h3><a href="/essays/the-road-is-empty/">The Road Is Empty: When Nobody's Watching and the Barriers Are Gone, What's Left to Stop Us?</a></h3>
-    <p class="theme">Theme: Personal Journey</p>
-    <p class="meta">November 2026<span class="sep">·</span>4 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/no-skill-for-deciding/">No Skill for Deciding</a></h3>
-    <p class="theme">Theme: Ambiguity and Decision-Making</p>
-    <p class="meta">October 2026<span class="sep">·</span>3 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/where-ambiguity-goes/">Where Ambiguity Goes</a></h3>
-    <p class="theme">Theme: Ambiguity and Decision-Making</p>
-    <p class="meta">October 2026<span class="sep">·</span>10 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/deep-enough-for-what/">Deep Enough for What? Technical Depth, Status, and Anxiety in Software Engineering</a></h3>
-    <p class="theme">Theme: Status and Seniority</p>
-    <p class="meta">October 2026<span class="sep">·</span>7 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/operate-explore-integrate/">Operate, Explore, Integrate: An RSE's Eat, Pray, Love</a></h3>
-    <p class="theme">Theme: Ambiguity and Decision-Making</p>
-    <p class="meta">September 2026<span class="sep">·</span>5 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/guide-for-non-engineers/">Contributing Into the Codebase: An AI Guide for Non-Developers</a></h3>
-    <p class="theme">Theme: Practical Guides</p>
-    <p class="meta">August 2026<span class="sep">·</span>13 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/all-throttle-no-gear/">All Throttle, No Gear: Why Research Software Engineering Needs Its Own Project Management Model</a></h3>
-    <p class="theme">Theme: Ambiguity and Decision-Making</p>
-    <p class="meta">July 2026<span class="sep">·</span>6 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/kool-aid/">Drinking the Kool-Aid: One RSE's Take on AI-Facilitated Work</a></h3>
-    <p class="theme">Theme: Personal Journey</p>
-    <p class="meta">June 2026<span class="sep">·</span>12 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/on-seniority/">On Seniority</a></h3>
-    <p class="theme">Theme: Status and Seniority</p>
-    <p class="meta">April 2026<span class="sep">·</span>9 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/letters-to-a-pen-pal/">Letters to a Pre-Scientist</a></h3>
-    <p class="theme">Theme: Personal Journey</p>
-    <p class="meta">January to October 2024<span class="sep">·</span>10 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/an-rse-is-born/">An RSE Is Born: A Personal Journey into Research Software Engineering</a></h3>
-    <p class="theme">Theme: Personal Journey</p>
-    <p class="meta">October 2024<span class="sep">·</span>6 min read</p>
-  </div>
-  <div class="item">
-    <h3><a href="/essays/conference-hacks/">Conference Hacks: From Submission to Success</a></h3>
-    <p class="theme">Theme: Practical Guides</p>
-    <p class="meta">October 2024<span class="sep">·</span>6 min read</p>
-  </div>
+<section class="band" aria-label="Posts">
+  <article class="post">
+    <p>November 2026<br>4 min read</p>
+    <div>
+      <h2><a href="/essays/the-road-is-empty/">The Road Is Empty: When Nobody's Watching and the Barriers Are Gone, What's Left to Stop Us?</a></h2>
+      <p class="serif">A security incident on a research project, AI that makes systems cheaper to defend and to attack, and why restraint becomes a moral question when the barriers disappear.</p>
+      <p class="theme">Personal Journey</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>October 2026<br>3 min read</p>
+    <div>
+      <h2><a href="/essays/no-skill-for-deciding/">No Skill for Deciding</a></h2>
+      <p class="serif">AI skills, meeting notes, and issue trackers help us document a research software project, but not decide. On making inaction visible and closing some options on purpose.</p>
+      <p class="theme">Ambiguity and Decision-Making</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>October 2026<br>10 min read</p>
+    <div>
+      <h2><a href="/essays/where-ambiguity-goes/">Where Ambiguity Goes</a></h2>
+      <p class="serif">Research software engineering, invisible labor, and the questions nobody has resolved: what it means to absorb ambiguity, who ends up carrying it, and where it should go.</p>
+      <p class="theme">Ambiguity and Decision-Making</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>October 2026<br>7 min read</p>
+    <div>
+      <h2><a href="/essays/deep-enough-for-what/">Deep Enough for What? Technical Depth, Status, and Anxiety in Software Engineering</a></h2>
+      <p class="serif">Technical depth, status, and anxiety in software engineering: why a collaborative profession keeps asking how technical its practitioners are, and what to ask instead.</p>
+      <p class="theme">Status and Seniority</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>September 2026<br>5 min read</p>
+    <div>
+      <h2><a href="/essays/operate-explore-integrate/">Operate, Explore, Integrate: An RSE's Eat, Pray, Love</a></h2>
+      <p class="serif">An RSE's Eat, Pray, Love: who absorbs the ambiguity in research software work, who gets to explore, and how the two can change each other.</p>
+      <p class="theme">Ambiguity and Decision-Making</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>August 2026<br>13 min read</p>
+    <div>
+      <h2><a href="/essays/guide-for-non-engineers/">Contributing Into the Codebase: An AI Guide for Non-Developers</a></h2>
+      <p class="serif">A guide for designers and other collaborators joining the dev workflow: the git/GitHub loop in plain English, and the fundamentals of how a basic web app works.</p>
+      <p class="theme">Practical Guides</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>July 2026<br>6 min read</p>
+    <div>
+      <h2><a href="/essays/all-throttle-no-gear/">All Throttle, No Gear: Why Research Software Engineering Needs Its Own Project Management Model</a></h2>
+      <p class="serif">Why research software engineering keeps succeeding by accident, and what a project lifecycle actually built for research, not corporate product work, might look like.</p>
+      <p class="theme">Ambiguity and Decision-Making</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>June 2026<br>12 min read</p>
+    <div>
+      <h2><a href="/essays/kool-aid/">Drinking the Kool-Aid: One RSE's Take on AI-Facilitated Work</a></h2>
+      <p class="serif">One RSE's take on AI-facilitated work: what got faster, what got harder, and what it means for research software engineering.</p>
+      <p class="theme">Personal Journey</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>April 2026<br>9 min read</p>
+    <div>
+      <h2><a href="/essays/on-seniority/">On Seniority</a></h2>
+      <p class="serif">What seniority actually is, what it makes you responsible for, when it's legitimate to pull the seniority card, and why AI makes the distinction harder to fake and more important to get right.</p>
+      <p class="theme">Status and Seniority</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>January to October 2024<br>10 min read</p>
+    <div>
+      <h2><a href="/essays/letters-to-a-pen-pal/">Letters to a Pre-Scientist</a></h2>
+      <p class="serif">A year of letters written to a middle schooler through Letters to a Pre-Scientist, a program pairing students with STEM professionals through snail mail.</p>
+      <p class="theme">Personal Journey</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>October 2024<br>6 min read</p>
+    <div>
+      <h2><a href="/essays/an-rse-is-born/">An RSE Is Born: A Personal Journey into Research Software Engineering</a></h2>
+      <p class="serif">A personal, somewhat accidental journey into research software engineering: what I got wrong, what I learned, and how my understanding of the job has changed.</p>
+      <p class="theme">Personal Journey</p>
+    </div>
+  </article>
+  <article class="post">
+    <p>October 2024<br>6 min read</p>
+    <div>
+      <h2><a href="/essays/conference-hacks/">Conference Hacks: From Submission to Success</a></h2>
+      <p class="serif">Practical rules for research software engineers at conferences: picking one, reading the call for submissions, cutting slides, working a poster, and the logistics nobody tells you about.</p>
+      <p class="theme">Practical Guides</p>
+    </div>
+  </article>
 </section>
 
-<section id="elsewhere">
-  <h2>Elsewhere</h2>
-  <div class="item">
-    <h3><a href="https://github.com/longshuicy/study_notes" target="_blank" rel="noopener">Study Notes</a></h3>
-    <p class="meta">Open notebook</p>
-    <p>Notes I keep while learning things.</p>
-  </div>
-</section>
-
-
-<section id="colophon">
-  <h2>Colophon</h2>
-  <div class="item">
-    <p>These essays are written with the help of a large language model. The ideas, opinions, arguments, and experiences are mine. The model works as a drafting and editing partner: pushing back on weak reasoning, suggesting a better ordering, and tightening sentences I have rewritten too many times to see clearly. Every line published here is one I have read, revised where needed, and chosen to keep.</p>
-    <p>Reading times are estimated from the word count of each essay at roughly 225 words per minute.</p>
-  </div>
-</section>
+<div class="band columns essays-foot">
+  <section style="flex: 1 1 280px">
+    <h2>Elsewhere</h2>
+    <p class="serif"><a href="https://github.com/longshuicy/study_notes" target="_blank" rel="noopener">Study Notes</a>. Notes I keep while learning things.</p>
+  </section>
+  <section id="colophon" style="flex: 2 1 420px">
+    <h2>Colophon</h2>
+      <p class="serif">These essays are written with the help of a large language model. The ideas, opinions, arguments, and experiences are mine. The model works as a drafting and editing partner: pushing back on weak reasoning, suggesting a better ordering, and tightening sentences I have rewritten too many times to see clearly. Every line published here is one I have read, revised where needed, and chosen to keep.</p>
+      <p class="serif">Reading times are estimated from the word count of each essay at roughly 225 words per minute.</p>
+  </section>
+</div>
+</main>
+</div>
 
 <footer>
-  <p>Champaign, Illinois. <a href="mailto:cwang138@illinois.edu">cwang138@illinois.edu</a></p>
+  <div class="wrap">
+    <div class="foot-name">
+      <a href="/">Chen Wang</a>
+      <p>Senior Research Software Engineer, National Center for Supercomputing Applications</p>
+    </div>
+    <nav aria-label="Work">
+      <p>Work</p>
+      <ul>
+        <li><a href="/cv/">CV</a></li>
+        <li><a href="/projects/">Professional projects</a></li>
+        <li><a href="/play/">Personal projects</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="More">
+      <p>More</p>
+      <ul>
+        <li><a href="/art/">Art</a></li>
+        <li><a href="/life/">Life</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Contact">
+      <p>Contact</p>
+      <ul>
+        <li><a href="https://github.com/longshuicy" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/chen-wang-1b9111ba/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/chenniferwang/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </nav>
+  </div>
 </footer>
-
-</div>
 </div>
 
 <script src="/essays/gate.js" defer></script>

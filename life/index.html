@@ -7,7 +7,7 @@
 <meta name="description" content="Chen Wang outside of work: Shanghai, languages, crafts, and hiking.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="icon" href="/assets/logo.png">
 </head>
@@ -15,50 +15,164 @@
 <div class="wrap">
 <header class="site-head">
   <a class="brand" href="/">Chen Wang</a>
-  <nav class="site-nav" aria-label="Sections"><ul><li><a href="/cv/">CV</a></li><li><a href="/projects/">Projects</a></li><li><a href="/play/">Play</a></li><li><a href="/art/">Art</a></li><li><a href="/life/" aria-current="page">Life</a></li></ul></nav>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="/cv/">CV</a>
+    <a href="/projects/">Professional projects</a>
+    <a href="/play/">Personal projects</a>
+    <a href="/art/">Art</a>
+    <a href="/life/" aria-current="page">Life</a>
+  </nav>
 </header>
 
+<main>
 <div class="page-head">
-  <h1 class="page-title">Life</h1>
+  <h1>Life</h1>
   <p class="lede">Everything the résumé leaves out.</p>
 </div>
 
-<section id="off-the-clock">
-  <h2>Off the clock</h2>
-  <p class="intro">Born and raised in Shanghai, China. Went to college in Hefei, then crossed an ocean for graduate school and somehow never left: I live now in Urbana-Champaign, a small college town in the middle of the Midwest. In my spare time, I enjoy painting and drawing, sewing and crafting, and I am always keen on picking up new languages to learn. More recently I have fallen for hiking, though as a city girl at heart, I keep it easy and scenic.</p>
+<section class="band" aria-label="Off the clock">
+  <div class="band-head"><h2>Off the clock</h2></div>
+  <p class="serif story">Born and raised in Shanghai, China. Went to college in Hefei, then crossed an ocean for graduate school and somehow never left: I live now in Urbana-Champaign, a small college town in the middle of the Midwest.</p>
+  <div class="hobbies">
+    <div>
+      <h3>Painting and drawing</h3>
+      <p class="serif">See <a href="/art/">Art</a> for the collections.</p>
+    </div>
+    <div>
+      <h3>Made by hand</h3>
+      <p class="serif"><a href="https://photos.app.goo.gl/vQVjkrJQp6symp9T8" target="_blank" rel="noopener">Sewing, crafting, and more</a>.</p>
+    </div>
+    <div>
+      <h3>Languages</h3>
+      <p class="serif">Always keen on picking up new ones.</p>
+    </div>
+    <div>
+      <h3>Hiking</h3>
+      <p class="serif">A city girl at heart, so I keep it <a href="https://photos.app.goo.gl/6PyxzkjG7CGVpkKPA" target="_blank" rel="noopener">easy and scenic</a>.</p>
+    </div>
+  </div>
 </section>
 
-<section id="monthly">
-  <h2>Monthly</h2>
-  <div class="month">
+<section class="band" aria-label="Monthly">
+  <div class="band-head"><h2>Monthly</h2></div>
+  <div class="filters" role="group" aria-label="Show one kind of entry">
+    <button type="button" data-kind="" aria-pressed="true">Everything</button>
+    <button type="button" data-kind="read" aria-pressed="false">Read</button>
+    <button type="button" data-kind="listen" aria-pressed="false">Listen</button>
+    <button type="button" data-kind="watch" aria-pressed="false">Watch</button>
+    <button type="button" data-kind="go" aria-pressed="false">Go</button>
+    <button type="button" data-kind="make" aria-pressed="false">Make</button>
+    <button type="button" data-kind="learn" aria-pressed="false">Learn</button>
+    <button type="button" data-kind="keep" aria-pressed="false">Keep</button>
+  </div>
+  <div class="months">
+  <section class="month" aria-label="November 2026">
     <h3>November 2026</h3>
-    <p><span class="cat">Read</span><a href="https://www.goodreads.com/book/show/38746485-becoming" target="_blank" rel="noopener"><em>Becoming</em></a>, Michelle Obama<span class="cat">Listen</span><a href="https://www.youtube.com/watch?v=hYwmMdtycqo" target="_blank" rel="noopener">"黑暗中漫舞"</a>, Eason Chan<span class="cat">Watch</span><a href="https://www.imdb.com/title/tt45368240/" target="_blank" rel="noopener"><em>You Can See Everything</em></a>, Nathan Fielder<span class="cat">Go</span>Chicago<span class="cat">Make</span><a href="https://github.com/longshuicy/daytrace" target="_blank" rel="noopener"><em>daytrace</em></a>, a macOS app that reconstructs your workday from the traces you already leave behind<span class="cat">Learn</span><a href="https://docs.google.com/presentation/d/1txJnvBViO979u5tmQAWDlsXYaKzlhPUw8aSUlvngwGo/edit?usp=sharing" target="_blank" rel="noopener">Agent and UI interaction</a></p>
-    <p><span class="cat">Keep</span>Back at SC26 after two years! Roaming the exhibit hall with colleagues and friends, collecting swag, with drinks ;-)</p>
-  </div>
+    <div class="covers">
+      <a class="cover" data-kind="read" href="https://www.goodreads.com/book/show/38746485-becoming" style="--tile:#123a57" tabindex="-1" aria-hidden="true"><b>Becoming</b><span>Michelle Obama</span><img src="/life/covers/becoming.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+      <a class="cover" data-kind="listen" href="https://www.youtube.com/watch?v=hYwmMdtycqo" style="--tile:#f9c80e;--tile-ink:#141414" tabindex="-1" aria-hidden="true"><b>黑暗中漫舞</b><span>Eason Chan</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/7e/a2/a97ea2db-0a6e-75a3-c1f8-a9ece883633d/EEG1025S-SHALL_WE_DANCE_SHALL_WE_TALK-.jpg/400x400bb.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+      <a class="cover" data-kind="watch" href="https://www.imdb.com/title/tt45368240/" tabindex="-1" aria-hidden="true"><b>You Can See Everything</b><span>Nathan Fielder</span><img src="/life/covers/you-can-see-everything.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+    </div>
+    <dl>
+      <div data-kind="read"><dt>Read</dt><dd><a href="https://www.goodreads.com/book/show/38746485-becoming"><em>Becoming</em></a>, Michelle Obama</dd></div>
+      <div data-kind="listen"><dt>Listen</dt><dd><a href="https://www.youtube.com/watch?v=hYwmMdtycqo">黑暗中漫舞</a>, Eason Chan</dd></div>
+      <div data-kind="watch"><dt>Watch</dt><dd><a href="https://www.imdb.com/title/tt45368240/"><em>You Can See Everything</em></a>, Nathan Fielder</dd></div>
+      <div data-kind="go"><dt>Go</dt><dd>Chicago</dd></div>
+      <div data-kind="make"><dt>Make</dt><dd><a href="https://github.com/longshuicy/daytrace" target="_blank" rel="noopener"><em>daytrace</em></a>, a macOS app that reconstructs your workday from the traces you already leave behind</dd></div>
+      <div data-kind="learn"><dt>Learn</dt><dd><a href="https://docs.google.com/presentation/d/1txJnvBViO979u5tmQAWDlsXYaKzlhPUw8aSUlvngwGo/edit?usp=sharing" target="_blank" rel="noopener">Agent and UI interaction</a></dd></div>
+      <div data-kind="keep"><dt>Keep</dt><dd>Back at SC26 after two years! Roaming the exhibit hall with colleagues and friends, collecting swag, with drinks ;-)</dd></div>
+    </dl>
+  </section>
 
-  <div class="month">
+  <section class="month" aria-label="October 2026">
     <h3>October 2026</h3>
-    <p><span class="cat">Read</span><a href="https://www.goodreads.com/book/show/213712095-blue-nights" target="_blank" rel="noopener"><em>Blue Nights</em></a>, Joan Didion<span class="cat">Watch</span><a href="https://www.imdb.com/title/tt21097264/" target="_blank" rel="noopener"><em>East of Eden</em></a><span class="cat">Go</span><a href="https://krannertcenter.com/events/sasha-velours-travesty" target="_blank" rel="noopener">Sasha Velour's <em>Travesty</em></a><span class="cat">Make</span>Web games: <a href="https://longshuicy.github.io/YouAreHere/" target="_blank" rel="noopener"><em>You Are Here</em></a> and <a href="https://longshuicy.github.io/asterism/" target="_blank" rel="noopener"><em>Asterism</em></a><span class="cat">Learn</span><a href="https://www.coursera.org/learn/game-design" target="_blank" rel="noopener">Introduction to Game Design</a></p>
-    <p><span class="cat">Keep</span>Trusting my own judgement. Take bigger intellectual risks, create without needing to prove my worth, and let curiosity win over fear.</p>
-  </div>
+    <div class="covers">
+      <a class="cover" data-kind="read" href="https://www.goodreads.com/book/show/213712095-blue-nights" style="--tile:#c4281b" tabindex="-1" aria-hidden="true"><b>Blue Nights</b><span>Joan Didion</span><img src="/life/covers/blue-nights.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+      <a class="cover" data-kind="watch" href="https://www.imdb.com/title/tt21097264/" tabindex="-1" aria-hidden="true"><b>East of Eden</b><img src="https://static.tvmaze.com/uploads/images/medium_portrait/643/1609556.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+    </div>
+    <dl>
+      <div data-kind="read"><dt>Read</dt><dd><a href="https://www.goodreads.com/book/show/213712095-blue-nights"><em>Blue Nights</em></a>, Joan Didion</dd></div>
+      <div data-kind="watch"><dt>Watch</dt><dd><a href="https://www.imdb.com/title/tt21097264/"><em>East of Eden</em></a></dd></div>
+      <div data-kind="go"><dt>Go</dt><dd><a href="https://krannertcenter.com/events/sasha-velours-travesty" target="_blank" rel="noopener">Sasha Velour's <em>Travesty</em></a></dd></div>
+      <div data-kind="make"><dt>Make</dt><dd>Web games: <a href="https://longshuicy.github.io/YouAreHere/" target="_blank" rel="noopener"><em>You Are Here</em></a> and <a href="https://longshuicy.github.io/asterism/" target="_blank" rel="noopener"><em>Asterism</em></a></dd></div>
+      <div data-kind="learn"><dt>Learn</dt><dd><a href="https://www.coursera.org/learn/game-design" target="_blank" rel="noopener">Introduction to Game Design</a></dd></div>
+      <div data-kind="keep"><dt>Keep</dt><dd>Trusting my own judgement. Take bigger intellectual risks, create without needing to prove my worth, and let curiosity win over fear.</dd></div>
+    </dl>
+  </section>
 
-  <div class="month">
+  <section class="month" aria-label="September 2026">
     <h3>September 2026</h3>
-    <p><span class="cat">Read</span><a href="https://www.goodreads.com/book/show/48930276-more-than-a-body" target="_blank" rel="noopener"><em>More Than a Body</em></a>, Lexie Kite &amp; Lindsay Kite<span class="cat">Listen</span><a href="https://www.youtube.com/watch?v=hI1QHpmZJV0" target="_blank" rel="noopener">"東京百貨"</a>, Stephanie Cheng<span class="cat">Watch</span><a href="https://www.imdb.com/title/tt36303968/" target="_blank" rel="noopener"><em>Furious</em></a>, Season 1<span class="cat">Go</span><a href="https://www.illinoisamish.org/" target="_blank" rel="noopener">Illinois Amish Heritage Center</a><span class="cat">Make</span>Practicing traditional Chinese calligraphy<span class="cat">Learn</span>Starting another fall semester of Korean class</p>
-    <p><span class="cat">Keep</span>On a random walk, I met an outdoor cat who let me pet him for a good five minutes.</p>
-  </div>
+    <div class="covers">
+      <a class="cover" data-kind="read" href="https://www.goodreads.com/book/show/48930276-more-than-a-body" style="--tile:#f9c80e;--tile-ink:#141414" tabindex="-1" aria-hidden="true"><b>More Than a Body</b><span>Lexie Kite &amp; Lindsay Kite</span><img src="/life/covers/more-than-a-body.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+      <a class="cover" data-kind="listen" href="https://www.youtube.com/watch?v=hI1QHpmZJV0" style="--tile:#c4281b" tabindex="-1" aria-hidden="true"><b>東京百貨</b><span>Stephanie Cheng</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/31/0b/00310bf4-5993-e622-6acd-2207b111a7ef/4897024195906.jpg/400x400bb.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+      <a class="cover" data-kind="watch" href="https://www.imdb.com/title/tt36303968/" tabindex="-1" aria-hidden="true"><b>Furious</b><span>Season 1</span><img src="https://static.tvmaze.com/uploads/images/medium_portrait/634/1585631.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+    </div>
+    <dl>
+      <div data-kind="read"><dt>Read</dt><dd><a href="https://www.goodreads.com/book/show/48930276-more-than-a-body"><em>More Than a Body</em></a>, Lexie Kite &amp; Lindsay Kite</dd></div>
+      <div data-kind="listen"><dt>Listen</dt><dd><a href="https://www.youtube.com/watch?v=hI1QHpmZJV0">東京百貨</a>, Stephanie Cheng</dd></div>
+      <div data-kind="watch"><dt>Watch</dt><dd><a href="https://www.imdb.com/title/tt36303968/"><em>Furious</em></a>, Season 1</dd></div>
+      <div data-kind="go"><dt>Go</dt><dd><a href="https://www.illinoisamish.org/" target="_blank" rel="noopener">Illinois Amish Heritage Center</a></dd></div>
+      <div data-kind="make"><dt>Make</dt><dd>Practicing traditional Chinese calligraphy</dd></div>
+      <div data-kind="learn"><dt>Learn</dt><dd>Starting another fall semester of Korean class</dd></div>
+      <div data-kind="keep"><dt>Keep</dt><dd>On a random walk, I met an outdoor cat who let me pet him for a good five minutes.</dd></div>
+    </dl>
+  </section>
 
-  <div class="month">
+  <section class="month" aria-label="August 2026">
     <h3>August 2026</h3>
-    <p><span class="cat">Read</span><a href="https://www.goodreads.com/book/show/2761.The_Denial_of_Death" target="_blank" rel="noopener"><em>The Denial of Death</em></a>, Ernest Becker<span class="cat">Listen</span><a href="https://www.youtube.com/watch?v=r_7-80t9tKA" target="_blank" rel="noopener">"庙堂之外"</a>, 陈楚生<span class="cat">Watch</span><a href="https://www.imdb.com/title/tt11198330/episodes/?season=2" target="_blank" rel="noopener"><em>House of the Dragon</em></a>, Season 2<span class="cat">Go</span><a href="https://dnr.illinois.gov/parks/park.starvedrock.html" target="_blank" rel="noopener">Starved Rock State Park</a><span class="cat">Make</span>HelloFresh meals, lol<span class="cat">Learn</span>Making little games and creating my own art assets</p>
-    <p><span class="cat">Keep</span>Reading the fifth prayer, on health, at my friend's wedding: "May you be blessed with health. May life bring you wholeness of mind, body and spirit. May you keep each other well-balanced and grounded, and live long that you may share many happy years together." Getting to be a tiny part of their day.</p>
+    <div class="covers">
+      <a class="cover" data-kind="read" href="https://www.goodreads.com/book/show/2761.The_Denial_of_Death" style="--tile:#0f4c46" tabindex="-1" aria-hidden="true"><b>The Denial of Death</b><span>Ernest Becker</span><img src="/life/covers/the-denial-of-death.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+      <a class="cover" data-kind="listen" href="https://www.youtube.com/watch?v=r_7-80t9tKA" style="--tile:#123a57" tabindex="-1" aria-hidden="true"><b>庙堂之外</b><span>陈楚生</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/a5/c3/bfa5c3b9-ae6f-3609-aafc-ba053e235d56/4896004118911.jpg/400x400bb.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+      <a class="cover" data-kind="watch" href="https://www.imdb.com/title/tt11198330/episodes/?season=2" tabindex="-1" aria-hidden="true"><b>House of the Dragon</b><span>Season 2</span><img src="https://static.tvmaze.com/uploads/images/medium_portrait/624/1560447.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>
+    </div>
+    <dl>
+      <div data-kind="read"><dt>Read</dt><dd><a href="https://www.goodreads.com/book/show/2761.The_Denial_of_Death"><em>The Denial of Death</em></a>, Ernest Becker</dd></div>
+      <div data-kind="listen"><dt>Listen</dt><dd><a href="https://www.youtube.com/watch?v=r_7-80t9tKA">庙堂之外</a>, 陈楚生</dd></div>
+      <div data-kind="watch"><dt>Watch</dt><dd><a href="https://www.imdb.com/title/tt11198330/episodes/?season=2"><em>House of the Dragon</em></a>, Season 2</dd></div>
+      <div data-kind="go"><dt>Go</dt><dd><a href="https://dnr.illinois.gov/parks/park.starvedrock.html" target="_blank" rel="noopener">Starved Rock State Park</a></dd></div>
+      <div data-kind="make"><dt>Make</dt><dd>HelloFresh meals, lol</dd></div>
+      <div data-kind="learn"><dt>Learn</dt><dd>Making little games and creating my own art assets</dd></div>
+      <div data-kind="keep"><dt>Keep</dt><dd>Reading the fifth prayer, on health, at my friend's wedding: "May you be blessed with health. May life bring you wholeness of mind, body and spirit. May you keep each other well-balanced and grounded, and live long that you may share many happy years together." Getting to be a tiny part of their day.</dd></div>
+    </dl>
+  </section>
+
   </div>
 </section>
+<p class="credit">Covers from <a href="https://openlibrary.org/" target="_blank" rel="noopener">Open Library</a>, <a href="https://www.tvmaze.com/" target="_blank" rel="noopener">TVmaze</a>, IMDb, and Apple Music.</p>
+</main>
+</div>
 
 <footer>
-  <p>Champaign, Illinois. <a href="mailto:cwang138@illinois.edu">cwang138@illinois.edu</a></p>
+  <div class="wrap">
+    <div class="foot-name">
+      <a href="/">Chen Wang</a>
+      <p>Senior Research Software Engineer, National Center for Supercomputing Applications</p>
+    </div>
+    <nav aria-label="Work">
+      <p>Work</p>
+      <ul>
+        <li><a href="/cv/">CV</a></li>
+        <li><a href="/projects/">Professional projects</a></li>
+        <li><a href="/play/">Personal projects</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="More">
+      <p>More</p>
+      <ul>
+        <li><a href="/art/">Art</a></li>
+        <li><a href="/life/">Life</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Contact">
+      <p>Contact</p>
+      <ul>
+        <li><a href="https://github.com/longshuicy" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/chen-wang-1b9111ba/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/chenniferwang/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </nav>
+  </div>
 </footer>
-
-</div>
+<script src="/life/life.js" defer></script>
 </body>
 </html>

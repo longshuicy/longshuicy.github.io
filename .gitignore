@@ -26,3 +26,10 @@ _site/
 
 ### Unpublished drafts (kept local on purpose) ###
 essays/collaborator-or-contractor/
+
+### Album photos live in Google Photos, never in this repo ###
+photos/
+albums/
+.photos-album
+*.heic
+*.HEIC

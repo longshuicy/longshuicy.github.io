@@ -7,45 +7,177 @@
 <meta name="description" content="Chen Wang, Senior Research Software Engineer at NCSA, University of Illinois Urbana-Champaign.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="icon" href="/assets/logo.png">
 </head>
-<body class="home">
+<body>
 <div class="wrap">
-<header class="site-head">
-
-  <nav class="site-nav" aria-label="Sections"><ul><li><a href="/cv/">CV</a></li><li><a href="/projects/">Projects</a></li><li><a href="/play/">Play</a></li><li><a href="/art/">Art</a></li><li><a href="/life/">Life</a></li></ul></nav>
+<header>
+  <div class="masthead">
+    <h1>Chen Wang</h1>
+    <p>Senior Research Software Engineer, <a href="https://www.ncsa.illinois.edu/" target="_blank" rel="noopener">National Center for Supercomputing Applications</a>, <a href="https://illinois.edu/" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a></p>
+  </div>
+  <nav class="home-nav" aria-label="Sections">
+    <div>
+      <a href="/cv/">CV</a>
+      <a href="/projects/">Professional projects</a>
+      <a href="/play/">Personal projects</a>
+      <a href="/art/">Art</a>
+      <a href="/life/">Life</a>
+    </div>
+    <div>
+      <a href="https://github.com/longshuicy" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/chen-wang-1b9111ba/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/chenniferwang/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </nav>
 </header>
 
-<div class="landing">
-  <div class="hero">
-    <img class="logo" src="/assets/logo.png" alt="Chen Wang">
-    <h1>Chen Wang</h1>
-    <p class="role">Senior Research Software Engineer,
-      <a href="https://www.ncsa.illinois.edu/" target="_blank" rel="noopener">National Center for Supercomputing Applications</a>,
-      <a href="https://illinois.edu/" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a>
-    </p>
-    <p class="intro">I build software for science: science gateways, research applications, data platforms, and AI/ML pipelines, spanning medical imaging, biotechnology, climate, natural hazard resilience, public health, and social media research. I am a former atmospheric science researcher, and I am still the happiest at the intersection of interdisciplinary science and code. Alongside this, I have grown a genuine passion for technical project management, backed by hands on experience putting it into practice. What drives me most is helping interdisciplinary science teams navigate complexity and reach their goals.</p>
-    <ul class="links">
-      <li><a href="mailto:cwang138@illinois.edu">cwang138@illinois.edu</a></li>
-      <li><a href="https://github.com/longshuicy" target="_blank" rel="noopener">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/chen-wang-1b9111ba/" target="_blank" rel="noopener">LinkedIn</a></li>
-    </ul>
+<main>
+<section class="about" aria-label="About">
+  <img src="/assets/logo.png" alt="Illustrated self-portrait of Chen Wang">
+  <div>
+    <p>I build software for science: science gateways, data platforms, and AI/ML pipelines.</p>
+    <p>A former atmospheric science researcher, I like helping interdisciplinary teams navigate complexity and reach their goals.</p>
   </div>
-  <ul class="doors">
-    <li><a href="/cv/"><span class="door-title">CV</span><span class="door-note">Experience, education, publications, and service</span></a></li>
-    <li><a href="/projects/"><span class="door-title">Professional Projects</span><span class="door-note">Science gateways, research platforms, and data infrastructure</span></a></li>
-    <li><a href="/play/"><span class="door-title">Play</span><span class="door-note">Small web games and deliberate misbehaviour</span></a></li>
-    <li><a href="/art/"><span class="door-title">Art</span><span class="door-note">Painting, drawing, digital art, and things made by hand</span></a></li>
-    <li><a href="/life/"><span class="door-title">Life</span><span class="door-note">Everything the résumé leaves out</span></a></li>
-  </ul>
+</section>
+
+<section class="band" aria-label="CV">
+  <div class="band-head"><h2>CV</h2><a href="/cv/">Full CV</a></div>
+  <div class="columns">
+    <div>
+      <h3>Experience</h3>
+      <dl class="rows">
+        <dt>2022 to now</dt><dd><strong>Senior Research Software Engineer</strong><br>National Center for Supercomputing Applications</dd>
+        <dt>2018 to 2022</dt><dd><strong>Research Programmer</strong><br>National Center for Supercomputing Applications</dd>
+        <dt>2017 to 2018</dt><dd><strong>Research Application Developer</strong><br>Technology Services, UIUC</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Education</h3>
+      <dl class="rows">
+        <dt>2016</dt><dd><strong>M.S. Bioenergy</strong><br>University of Illinois Urbana-Champaign</dd>
+        <dt>2014</dt><dd><strong>M.S. Atmospheric Physics and Atmospheric Environment</strong><br>University of Science and Technology of China</dd>
+        <dt>2011</dt><dd><strong>B.S. Atmospheric Science</strong><br>University of Science and Technology of China</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Professional projects">
+  <div class="band-head"><h2>Professional projects</h2><a href="/projects/">All 10 projects</a></div>
+  <div class="teasers">
+    <article><h3><a href="https://chat.illinois.edu/" target="_blank" rel="noopener">Illinois Chat</a></h3><p class="serif">An AI teaching assistant platform</p><p class="small">Senior Developer</p></article>
+    <article><h3><a href="https://www.woodwellclimate.org/project/permafrost-discovery-gateway/" target="_blank" rel="noopener">Permafrost Discovery Gateway</a></h3><p class="serif">AI/ML driven tracking of Arctic permafrost thaw</p><p class="small">Developer</p></article>
+    <article><h3><a href="https://in-core.org/" target="_blank" rel="noopener">IN-CORE</a></h3><p class="serif">Modeling tools for natural hazards and community resilience</p><p class="small">Senior Developer</p></article>
+    <article><h3><a href="https://icloudbiofoundry.illinois.edu/" target="_blank" rel="noopener">Illinois Cloud Biofoundry</a></h3><p class="serif">AI, cloud computing, and automated scientific workflows</p><p class="small">Technical Project Manager</p></article>
+    <article><h3><a href="https://bioengineering.illinois.edu/news/MarginDX" target="_blank" rel="noopener">MarginDx</a></h3><p class="serif">Surgical precision for tumor removal</p><p class="small">Senior Developer</p></article>
+    <article><h3><a href="https://ncsa.github.io/DACHub/" target="_blank" rel="noopener">Direct Air Capture Hub</a></h3><p class="serif">DOE funded, with Illinois Sustainable Technology Center</p><p class="small">Technical Lead</p></article>
+  </div>
+</section>
+
+<section class="band" aria-label="Personal projects">
+  <div class="band-head"><h2>Personal projects</h2><a href="/play/">See all</a></div>
+  <div class="teasers teasers-three">
+    <article><h3><a href="https://github.com/longshuicy/Wearabouts" target="_blank" rel="noopener">Wearabouts</a></h3><p class="serif">Plans outfits from the clothes you already own.</p></article>
+    <article><h3><a href="https://github.com/longshuicy/notewarden" target="_blank" rel="noopener">NoteWarden</a></h3><p class="serif">Keeps Apple Notes tidy and free of secrets, with a local AI model.</p></article>
+    <article><h3><a href="https://longshuicy.github.io/speak-software/" target="_blank" rel="noopener">Speak Software</a></h3><p class="serif">Software as a second language, a one-hour workshop.</p></article>
+    <article><h3><a href="https://longshuicy.github.io/asterism/" target="_blank" rel="noopener">Asterism</a></h3><p class="serif">Twelve drawings, scattered into constellations of fragments.</p></article>
+    <article><h3><a href="https://longshuicy.github.io/YouAreHere/" target="_blank" rel="noopener">You Are Here</a></h3><p class="serif">You wake up inside a character graph from a famous story.</p></article>
+    <article><h3><a href="https://longshuicy.github.io/SUPERSTES/" target="_blank" rel="noopener">Superstes</a></h3><p class="serif">A short narrative web game about being correct too early.</p></article>
+  </div>
+</section>
+
+<section class="band" aria-label="Art">
+  <div class="band-head"><h2>Art</h2><a href="/art/">All collections</a></div>
+  <div class="collections">
+    <div>
+      <div class="quad">
+        <img src="/art/colorpencil/_edited_52879776935_l.jpg" width="1024" height="1024" alt="Color pencil portrait study" loading="lazy">
+        <img src="/art/colorpencil/the_glory_final_52614501068_l.jpg" width="1024" height="1024" alt="Color pencil portrait, The Glory" loading="lazy">
+        <img src="/art/colorpencil/yellowstone_51796141943_l.jpg" width="1024" height="1019" alt="Color pencil portrait, Yellowstone" loading="lazy">
+        <img src="/art/colorpencil/liberation_diary_final_52464643357_l.jpg" width="1024" height="1024" alt="Color pencil portrait, Liberation Diary" loading="lazy">
+      </div>
+      <h3><a href="/art/">Color Pencil</a></h3>
+      <p class="serif">22 portrait studies, mostly characters from films and series</p>
+    </div>
+    <div>
+      <div class="quad quad-poster">
+        <img src="/art/poster/0_cover_no_text_52638196658_l.jpg" width="683" height="1024" alt="Poster series cover: project mascots gathered together" loading="lazy">
+        <img src="/art/poster/2_datawolf_51727082127_l.jpg" width="683" height="1024" alt="DataWolf poster: a wolf pack running toward the viewer" loading="lazy">
+        <img src="/art/poster/untitled-artwork_53382403087_l.jpg" width="683" height="1024" alt="NCSA poster: flags strung above a corridor toward a globe" loading="lazy">
+        <img src="/art/poster/1_clowder_51728542394_l.jpg" width="683" height="1024" alt="Clowder 2.0 poster: a tiger in a shirt and tie" loading="lazy">
+      </div>
+      <h3><a href="/art/">Posters</a></h3>
+      <p class="serif">15 posters for research software projects</p>
+    </div>
+    <div>
+      <div class="quad">
+        <img src="/art/zodiac/tiger-copy_53192107377_l.jpg" width="1024" height="1024" alt="Chinese zodiac tiger illustration" loading="lazy">
+        <img src="/art/zodiac/rabbit-copy-3_53192565016_l.jpg" width="1024" height="1024" alt="Chinese zodiac rabbit illustration" loading="lazy">
+        <img src="/art/zodiac/goat-copy_53164949710_l.jpg" width="1024" height="1024" alt="Chinese zodiac goat illustration" loading="lazy">
+        <img src="/art/zodiac/dragon_52685489565_l.jpg" width="1024" height="1024" alt="Chinese zodiac dragon illustration" loading="lazy">
+      </div>
+      <h3><a href="/art/">Chinese Zodiac</a></h3>
+      <p class="serif">One animal for each year of the cycle</p>
+    </div>
+    <div>
+      <div class="quad quad-sign">
+        <img src="/art/starsign/aries_54464815655_l.jpg" width="683" height="1024" alt="Aries poster" loading="lazy">
+        <img src="/art/starsign/slide4_54191505987_l.jpg" width="683" height="1024" alt="Leo poster: a roaring lion" loading="lazy">
+        <img src="/art/starsign/scorpio_54464460911_l.jpg" width="683" height="1024" alt="Scorpio poster" loading="lazy">
+        <img src="/art/starsign/taurus_54464460991_l.jpg" width="683" height="1024" alt="Taurus poster" loading="lazy">
+      </div>
+      <h3><a href="/art/">Star Signs</a></h3>
+      <p class="serif">Twelve western zodiac posters</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Life in November">
+  <div class="band-head"><h2>Life in November</h2><a href="/life/">Every month</a></div>
+  <dl class="rows rows-life">
+    <dt>Read</dt><dd><em>Becoming</em>, Michelle Obama</dd>
+    <dt>Listen</dt><dd>黑暗中漫舞, Eason Chan</dd>
+    <dt>Watch</dt><dd><em>You Can See Everything</em>, Nathan Fielder</dd>
+    <dt>Go</dt><dd>Chicago</dd>
+    <dt>Make</dt><dd><em>daytrace</em>, a macOS app that reconstructs your workday</dd>
+  </dl>
+</section>
+</main>
 </div>
 
 <footer>
-  <p>Champaign, Illinois. <a href="mailto:cwang138@illinois.edu">cwang138@illinois.edu</a></p>
+  <div class="wrap">
+    <div class="foot-name">
+      <a href="/">Chen Wang</a>
+      <p>Senior Research Software Engineer, National Center for Supercomputing Applications</p>
+    </div>
+    <nav aria-label="Work">
+      <p>Work</p>
+      <ul>
+        <li><a href="/cv/">CV</a></li>
+        <li><a href="/projects/">Professional projects</a></li>
+        <li><a href="/play/">Personal projects</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="More">
+      <p>More</p>
+      <ul>
+        <li><a href="/art/">Art</a></li>
+        <li><a href="/life/">Life</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Contact">
+      <p>Contact</p>
+      <ul>
+        <li><a href="https://github.com/longshuicy" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/chen-wang-1b9111ba/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/chenniferwang/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </nav>
+  </div>
 </footer>
-
-</div>
 </body>
 </html>
