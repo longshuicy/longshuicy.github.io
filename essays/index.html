@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Locked · Chen Wang</title>
-<meta name="description" content="This page is password protected.">
-<meta name="robots" content="noindex, nofollow">
+<title>Essays · Chen Wang</title>
+<meta name="description" content="&quot;My professional diary&quot;, by Chen Wang.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -13,17 +12,6 @@
 <link rel="icon" href="/assets/logo.png">
 </head>
 <body>
-<div id="gate-overlay" class="gate-overlay">
-  <form id="gate-form" class="gate-card">
-    <h2>This page is locked</h2>
-    <p>Enter the password to continue.</p>
-    <input type="password" id="gate-password" autocomplete="off" required>
-    <button type="submit">Unlock</button>
-    <p id="gate-error" class="gate-error" hidden>Incorrect password.</p>
-  </form>
-</div>
-
-<div id="protected-content" style="display:none">
 <div class="wrap">
 <header class="site-head">
   <a class="brand" href="/">Chen Wang</a>
@@ -31,6 +19,7 @@
     <a href="/cv/">CV</a>
     <a href="/projects/">Professional projects</a>
     <a href="/play/">Personal projects</a>
+    <a href="/essays/" aria-current="page">Essays</a>
     <a href="/art/">Art</a>
     <a href="/life/">Life</a>
   </nav>
@@ -39,7 +28,7 @@
 <main>
 <div class="page-head">
   <h1>Essays</h1>
-  <p class="lede">Notes on software, science, and the people in between.</p>
+  <p class="lede">"My professional diary"</p>
 </div>
 
 <!-- Post ideas parked here:
@@ -51,6 +40,14 @@
      - Why I made Superstes and WrongUINverse
 -->
 <section class="band" aria-label="Posts">
+  <article class="post">
+    <p>January 2027<br>4 min read</p>
+    <div>
+      <h2><a href="/essays/the-meaning-of-making-things/">The Meaning of Making Things</a></h2>
+      <p class="serif">AI can now draw my friends' pets better than I can. On skill, taste, Camus, and why the desire to make things persists even when the reasons for it start to feel fragile.</p>
+      <p class="theme">Personal Journey</p>
+    </div>
+  </article>
   <article class="post">
     <p>November 2026<br>4 min read</p>
     <div>
@@ -180,6 +177,7 @@
     <nav aria-label="More">
       <p>More</p>
       <ul>
+        <li><a href="/essays/">Essays</a></li>
         <li><a href="/art/">Art</a></li>
         <li><a href="/life/">Life</a></li>
       </ul>
@@ -194,8 +192,5 @@
     </nav>
   </div>
 </footer>
-</div>
-
-<script src="/essays/gate.js" defer></script>
 </body>
 </html>

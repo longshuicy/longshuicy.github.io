@@ -270,11 +270,13 @@ h2 { font-size: 24px; line-height: 1.2; font-weight: 800; letter-spacing: -.02em
 
 /* ---- Essays index ---- */
 .post { display: flex; flex-wrap: wrap; gap: 6px 40px; border-top: 1px solid var(--line); padding: 18px 0 24px; }
+.post:first-child { border-top: 0; padding-top: 4px; }
 .post > p { flex: 1 1 180px; font-size: 14px; line-height: 1.75; color: var(--muted); }
 .post > div { flex: 4 1 300px; min-width: min(560px, 100%); }
 .post h2 { margin-bottom: 6px; font-size: 20px; line-height: 1.22; font-weight: 700; letter-spacing: -.015em; text-wrap: pretty; }
 .post .serif { max-width: 760px; font-size: 16px; line-height: 1.48; }
 .post .theme { margin-top: 8px; font-size: 14px; color: var(--accent); }
+.essays-foot { border-top: 0; }
 .essays-foot h2 { margin-bottom: 12px; font-size: 20px; }
 .essays-foot .serif { font-size: 16px; line-height: 1.5; }
 .essays-foot .serif + .serif { margin-top: 12px; }

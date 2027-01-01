@@ -12,7 +12,7 @@ Plain static HTML + CSS, no build step. GitHub Pages serves the `main` branch ro
 index.html              # home, a summary of every section
 cv/ projects/ play/     # CV, professional projects, personal projects
 art/ life/              # galleries, monthly record
-essays/                 # written but unlisted: nothing links here yet
+essays/                 # essays, newest first
 styles.css              # theme and layout for every page (light and dark)
 ```
 
@@ -53,3 +53,7 @@ Films are not on TVmaze. Save a poster about 400px wide into `life/covers/` (IMD
 The buttons above the months (Read, Listen and so on) gather that kind from every month into one list. `life/life.js` builds it from the months, so there is nothing extra to update.
 
 The home page repeats the current month under "Life in ...", so update both.
+
+### Essays
+
+A new essay goes at the top of `essays/index.html`. The home page shows the latest three, so update both.
